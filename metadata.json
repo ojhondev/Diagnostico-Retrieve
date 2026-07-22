@@ -1,0 +1,6 @@
+{
+  "name": "Diagnóstico de E-commerces de Moda",
+  "description": "Landing page de diagnóstico de CRO para e-commerces de moda baseada na metodologia RCS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
